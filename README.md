@@ -1,0 +1,1 @@
+Hello, I am <b>Zoraemon</b>. This repository is my memoire for learning <b>Typescript</b>.
